@@ -89,7 +89,15 @@
 							<header>
 								<h2 class="alt welcome-title">Hi! Welcome to <strong>Zirdi's website</strong></h2>
 							</header>
-
+							<div class="hero-updates" aria-label="Latest updates">
+								<h3 class="hero-updates-heading">Latest Updates</h3>
+								<a class="hero-update" href="#planqc-case-study">
+									<span class="hero-update-title">Planqc and Neutral Atom Computing Case Study</span>
+								</a>
+								<a class="hero-update" href="#quantum-mechanics-exercises">
+									<span class="hero-update-title">Quantum Mechanics Exercises</span>
+								</a>
+							</div>
 
 						</div>
 					</section>
@@ -484,7 +492,6 @@
 				<!-- Publications -->
 					<section id="publications" class="four">
 						<div class="container">
-
 							<div class="catalogue-heading">
 								<h2>Publications and Reports</h2>
 								<div class="catalogue-toolbar" data-catalogue-filter="publications">
@@ -500,9 +507,9 @@
 										<label><input type="checkbox" value="Exercises" /> Exercises</label>
 										<label><input type="checkbox" value="LaTeX" /> LaTeX</label>
 										<div class="catalogue-sort-options"><span>Sort order</span>
-											<label><input type="radio" name="publications-sort" value="alphabetical" checked /> Alphabetical</label>
+											<label><input type="radio" name="publications-sort" value="alphabetical" /> Alphabetical</label>
 											<label><input type="radio" name="publications-sort" value="oldest" /> Oldest</label>
-											<label><input type="radio" name="publications-sort" value="recent" /> Recent</label>
+											<label><input type="radio" name="publications-sort" value="recent" checked /> Newest first</label>
 										</div>
 									</div></details>
 								</div>
@@ -521,10 +528,47 @@
 									data-media="teethProbeProject.pdf"
 									data-kind="pdf"
 									data-tags="Classwork,Report"
-								><img src="images/teethProbeProject.png" alt="" />
+								><img src="images/teeth-probing-blue-light.png" alt="Tooth sample being probed with blue light" />
 <span class="publication-tile-title">Optical Detection of Dental Caries</span>
 <span class="publication-tile-tags"></span>
 <time datetime="2021-06-24">24 June 2021</time>
+								</button>
+								<button
+									type="button"
+									class="publication-tile catalogue-card"
+									data-group="publications"
+									data-title="Electromagnet for Cold Atoms: Undergraduate Thesis"
+									data-description="My undergraduate thesis on the design and characterization of a Bitter-type electromagnet for cold atom experiments."
+									data-date="2023-04-03"
+									data-date-label="3 April 2023"
+									data-media="electromagnet-capstone.pdf"
+									data-original-url="electromagnet-capstone.pdf"
+									data-original-label="Download thesis PDF"
+									data-kind="pdf"
+									data-tags="Thesis,Report"
+								><img src="images/electromagnet-thesis-thumbnail.png" alt="CAD rendering of the undergraduate electromagnet design" />
+<span class="publication-tile-title">Electromagnet for Cold Atoms: Undergraduate Thesis</span>
+<span class="publication-tile-tags"></span>
+<time datetime="2023-04-03">3 April 2023</time>
+								</button>
+								<button
+									type="button"
+									class="publication-tile catalogue-card"
+									data-group="publications"
+										id="planqc-case-study"
+									data-title="Planqc and Neutral Atom Computing Case Study"
+										data-description="For my industry seminar course in my MSc in Quantum Technologies, I was tasked with reporting on one of our industry seminar speakers. I choice to do my report on Planqc and their neutral atom quantum computing projects. The report was formative and does not constitute a polished piece of writing, and the final report for this course will be more thorough and posted sometime in late March 2027."
+									data-date="2026-12-08"
+									data-date-label="8 December 2026"
+									data-media="reports/planqc-neutral-atom-computing-case-study.pdf"
+									data-original-url="reports/planqc-neutral-atom-computing-case-study.pdf"
+									data-original-label="Download case study PDF"
+									data-kind="pdf"
+									data-tags="Report,Study"
+								><img src="images/planqc-logo.png" alt="Planqc logo" />
+<span class="publication-tile-title">Planqc and Neutral Atom Computing Case Study</span>
+<span class="publication-tile-tags"></span>
+<time datetime="2026-12-08">8 December 2026</time>
 								</button>
 								<button
 									type="button"
@@ -552,20 +596,21 @@
 									data-title="Tropical Cyclones and Climate Change"
 									data-description="Infographic with data-backed claims that climate change-induced tropical cyclone intensities
 											will increase, having adverse effects on many ecosystems."
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2020-12-01"
+									data-date-label="1 December 2020"
 									data-media="SI2 Team Poster.png"
 									data-kind="image"
 									data-tags="Classwork,Presentation"
 								><img src="images/SI2 Team Poster copy.png" alt="" />
 <span class="publication-tile-title">Tropical Cyclones and Climate Change</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2020-12-01">1 December 2020</time>
 								</button>
 								<button
 									type="button"
 									class="publication-tile catalogue-card"
 									data-group="publications"
+									id="quantum-mechanics-exercises"
 									data-title="Quantum Mechanics Exercises"
 									data-description="In preparation for my MSc, I've read the textbook &quot;Principles of Quantum Mechanics&quot; by Shankar in great detail. I even worked through every question in the textbook up to chapter 12. Here are a select few chapters' exercises that were worth typesetting in LaTeX so I don't forget them."
 									data-date="2026-09-21"
@@ -575,7 +620,7 @@
 									data-original-label="Open chapter viewer"
 									data-kind="pdf"
 									data-tags="Study,Exercises,LaTeX"
-								><img src="images/quantum-mechanics-exercises.png" alt="Preview of a typeset quantum mechanics exercise with equations" />
+								><img src="images/quantum-mechanics-exercises-cover.png" alt="Cover of Principles of Quantum Mechanics, second edition" />
 <span class="publication-tile-title">Quantum Mechanics Exercises</span>
 <span class="publication-tile-tags"></span>
 <time datetime="2026-09-21">September 21st 2026</time>
@@ -622,9 +667,9 @@
 										<label><input type="checkbox" value="Misc" /> Misc</label>
 										<label><input type="checkbox" value="Writing" /> Writing</label>
 										<div class="catalogue-sort-options"><span>Sort order</span>
-											<label><input type="radio" name="other-sort" value="alphabetical" checked /> Alphabetical</label>
+										<label><input type="radio" name="other-sort" value="alphabetical" /> Alphabetical</label>
 											<label><input type="radio" name="other-sort" value="oldest" /> Oldest</label>
-											<label><input type="radio" name="other-sort" value="recent" /> Recent</label>
+										<label><input type="radio" name="other-sort" value="recent" checked /> Newest first</label>
 										</div>
 									</div></details>
 								</div>
@@ -635,10 +680,28 @@
 									type="button"
 									class="publication-tile catalogue-card"
 									data-group="other"
+									data-title="Overdrive: Album Release"
+									data-description="My album release, Overdrive. Listen on Spotify."
+									data-date="2022-08-19"
+									data-date-label="19 August 2022"
+									data-media=""
+									data-original-url="https://open.spotify.com/artist/55gI9Vfk3VYOqEmhaMI4pN"
+									data-original-label="Listen on Spotify"
+									data-kind="link"
+									data-tags="Music"
+								><img src="images/ofr-release.png" alt="Overdrive album artwork" />
+<span class="publication-tile-title">Overdrive: Album Release</span>
+<span class="publication-tile-tags"></span>
+<time datetime="2022-08-19">19 August 2022</time>
+								</button>
+								<button
+									type="button"
+									class="publication-tile catalogue-card"
+									data-group="other"
 									data-title="Mathematics and Physics Tutoring"
 									data-description="I am available for private tutoring in mathematics and physics!"
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2020-12-01"
+									data-date-label="1 December 2020"
 									data-media="images/tutor.jpeg"
 									data-original-url="images/tutor.jpeg"
 									data-original-label="View image"
@@ -647,7 +710,7 @@
 								><img src="images/tutor.jpeg" alt="" />
 <span class="publication-tile-title">Mathematics and Physics Tutoring</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2020-12-01">1 December 2020</time>
 								</button>
 								<button
 									type="button"
@@ -655,8 +718,8 @@
 									data-group="other"
 									data-title="Songs Inspired by the Sky"
 									data-description="My first EP with songs that draw inspiration from the sky."
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2020-12-23"
+									data-date-label="23 December 2020"
 									data-media="images/EP.JPG"
 									data-original-url="https://open.spotify.com/artist/55gI9Vfk3VYOqEmhaMI4pN?si=RBOCtjwYSPK2E2aNdOGmAw&amp;dl_branch=1"
 									data-original-label="Listen on Spotify"
@@ -665,7 +728,7 @@
 								><img src="images/EP.JPG" alt="" />
 <span class="publication-tile-title">Songs Inspired by the Sky</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2020-12-23">23 December 2020</time>
 								</button>
 								<button
 									type="button"
@@ -673,8 +736,8 @@
 									data-group="other"
 									data-title="Interesting Reads"
 									data-description="Interesting reads!"
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2019-12-19"
+									data-date-label="19 December 2019"
 									data-media="images/goodReads.png"
 									data-original-url="images/goodReads.png"
 									data-original-label="View image"
@@ -683,7 +746,7 @@
 								><img src="images/goodReads.png" alt="" />
 <span class="publication-tile-title">Interesting Reads</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2019-12-19">19 December 2019</time>
 								</button>
 								<button
 									type="button"
@@ -691,8 +754,8 @@
 									data-group="other"
 									data-title="Tiwala: Original Musical"
 									data-description="An original musical made by friends, for which I produced some songs."
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2021-06-20"
+									data-date-label="20 June 2021"
 									data-media="images/tiwala.jpeg"
 									data-original-url="https://www.facebook.com/tiwala.productions"
 									data-original-label="Visit Tiwala Productions"
@@ -701,7 +764,7 @@
 								><img src="images/tiwala.jpeg" alt="" />
 <span class="publication-tile-title">Tiwala: Original Musical</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2021-06-20">20 June 2021</time>
 								</button>
 								<button
 									type="button"
@@ -727,8 +790,8 @@
 									data-group="other"
 									data-title="M33 X-7: A Black Hole Binary Song"
 									data-description="My song about the M33 X-7 black hole binary (and other music)."
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2020-07-15"
+									data-date-label="15 July 2020"
 									data-media="https://www.youtube-nocookie.com/embed/AeVQ3rC1Xdw"
 									data-original-url="https://youtu.be/AeVQ3rC1Xdw"
 									data-original-label="Watch on YouTube"
@@ -737,7 +800,7 @@
 								><img src="images/m33song.png" alt="" />
 <span class="publication-tile-title">M33 X-7: A Black Hole Binary Song</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2020-07-15">15 July 2020</time>
 								</button>
 								<button
 									type="button"
@@ -746,8 +809,8 @@
 									data-title="The Story Behind the M33 X-7 Song"
 									data-description="An explanation of the song's symbolism, which characterizes the black hole's parameters and
 											behaviour."
-									data-date="2023-01-01"
-									data-date-label="1 January 2023"
+									data-date="2020-07-15"
+									data-date-label="15 July 2020"
 									data-media="m33x7BH.pdf"
 									data-original-url="m33x7BH.pdf"
 									data-original-label="Download PDF"
@@ -756,7 +819,7 @@
 								><img src="images/m33expl.png" alt="" />
 <span class="publication-tile-title">The Story Behind the M33 X-7 Song</span>
 <span class="publication-tile-tags"></span>
-<time datetime="2023-01-01">1 January 2023</time>
+<time datetime="2020-07-15">15 July 2020</time>
 								</button>
 							</div>
 							<p class="catalogue-empty" data-catalogue-empty="other" hidden>No search results... yet :D</p>

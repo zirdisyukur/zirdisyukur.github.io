@@ -1674,6 +1674,7 @@
 }
 .publication-tile[data-title="Quantum Mechanics Exercises"] > img {
 	object-fit: contain;
+	transform: scale(1.1);
 }
 .publication-tile-title {
 	display: block;
@@ -1934,6 +1935,31 @@
 	flex: 0 0 auto;
 	margin: 0;
 	text-align: left;
+}
+.latest-updates {
+	margin: -1.5rem 0 1.25rem;
+	padding: .65rem 1rem;
+	border-left: 3px solid #667b86;
+	background: rgba(255,255,255,.55);
+	text-align: left;
+}
+.latest-updates h2 {
+	margin: 0 0 .35rem;
+	font-size: 1rem;
+}
+.latest-updates ul {
+	margin: 0;
+	padding-left: 1.25rem;
+	font-size: .85rem;
+	line-height: 1.45;
+}
+.latest-updates li + li {
+	margin-top: .15rem;
+}
+.latest-updates time {
+	margin-left: .5rem;
+	color: #69767d;
+	font-size: .9em;
 }
 .catalogue-toolbar {
 	display: flex;

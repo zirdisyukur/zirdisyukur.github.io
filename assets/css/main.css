@@ -2746,6 +2746,52 @@ input, select, textarea {
 	#main > section.one .welcome-title strong {
 		font-weight: 900;
 	}
+	#main > section.one .hero-updates {
+		display: flex;
+		justify-content: center;
+		align-items: stretch;
+		gap: .8rem;
+		margin: 1rem auto 0;
+		flex-wrap: wrap;
+	}
+	#main > section.one .hero-updates-heading {
+		flex: 0 0 100%;
+		margin: 0 0 -.25rem;
+		font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+		font-size: 1rem;
+		font-weight: 800;
+		letter-spacing: .02em;
+		text-align: center;
+		text-shadow: 0 2px 14px rgba(0,0,0,.75);
+	}
+	#main > section.one .hero-update {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		min-width: 13rem;
+		max-width: 20rem;
+		padding: .7rem 1rem;
+		border: 1px solid rgba(255,255,255,.45);
+		border-radius: 10px;
+		background: rgba(7, 11, 22, .48);
+		color: #fff;
+		font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+		text-align: left;
+		text-decoration: none;
+		backdrop-filter: blur(4px);
+		-webkit-backdrop-filter: blur(4px);
+		transition: background-color .2s ease, transform .2s ease;
+	}
+	#main > section.one .hero-update:hover,
+	#main > section.one .hero-update:focus-visible {
+		background: rgba(7, 11, 22, .72);
+		transform: translateY(-2px);
+	}
+	#main > section.one .hero-update-title {
+		font-size: .95rem;
+		font-weight: 750;
+		line-height: 1.3;
+	}
 	#logo {
 		min-height: 0;
 	}
@@ -2821,6 +2867,15 @@ input, select, textarea {
 		}
 		#main > section.one .welcome-title {
 			font-size: clamp(1.8rem, 7vw, 2.5rem);
+		}
+		#main > section.one .hero-updates {
+			flex-direction: column;
+			align-items: center;
+			gap: .55rem;
+		}
+		#main > section.one .hero-update {
+			box-sizing: border-box;
+			width: min(100%, 21rem);
 		}
 	}
 
@@ -3355,6 +3410,7 @@ input, select, textarea {
 }
 .publication-tile[data-title="Quantum Mechanics Exercises"] > img {
   object-fit: contain;
+	transform: scale(1.1);
 }
 .publication-tile-title {
   display: block;
